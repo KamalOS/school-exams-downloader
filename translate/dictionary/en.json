@@ -1,0 +1,18 @@
+{
+    "language": "Language",
+
+    "countries": [
+        "Morocco",
+        "France"
+    ],
+
+    "specifiers": [
+        "Country",
+        "Level",
+        "Degree",
+        "Option",
+        "Courses & Exams"
+    ],
+
+    "no-results": "There are no results."
+}

@@ -1,0 +1,46 @@
+# OS
+Thumbs.db
+.DS_Store
+ehthumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+.history/
+
+# Node
+node_modules/
+dist/
+build/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+
+# Java
+target/
+*.class
+
+# Logs
+*.log
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Misc
+.DS_Store
+.Spotlight-V100
+.Trashes

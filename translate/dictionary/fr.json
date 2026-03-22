@@ -1,0 +1,18 @@
+{
+    "language": "Langage",
+
+    "countries": [
+        "Maroc",
+        "France"
+    ],
+
+    "specifiers": [
+        "Pays",
+        "Niveau",
+        "Certificat",
+        "Option",
+        "Cours & Examens"
+    ],
+    
+    "no-results": "Aucun résultats."
+}
